@@ -8,6 +8,10 @@ Working branch
 --------------------------------------------------------------------------------------------------------------------
 https://github.com/itssingh/fossology/tree/feat/newagent%2Fscancode  <br>
 
+Working Issue
+--------------------------------------------------------------------------------------------------------------------
+https://github.com/fossology/fossology/issues/1924
+
 Current update doc
 -------------------------------------------------------------------------------------------------------------------
 https://github.com/itssingh/fossology/discussions/1 <br>
