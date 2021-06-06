@@ -12,7 +12,7 @@ Working Issue
 --------------------------------------------------------------------------------------------------------------------
 https://github.com/fossology/fossology/issues/1924
 
-Current update doc
+Current update
 -------------------------------------------------------------------------------------------------------------------
 https://github.com/itssingh/fossology/discussions/1 <br>
 
