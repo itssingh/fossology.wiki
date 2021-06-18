@@ -6,7 +6,7 @@ https://itssingh.github.io/gsoc-blog/ <br>
 
 Working branch
 --------------------------------------------------------------------------------------------------------------------
-https://github.com/itssingh/fossology/tree/feat/newagent%2Fscancode  <br>
+https://github.com/itssingh/fossology/tree/feat/newagent%2Fscancode-toolkit  <br>
 
 Working Issue
 --------------------------------------------------------------------------------------------------------------------
