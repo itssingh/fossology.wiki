@@ -52,6 +52,7 @@
    |copyright UI|Highlight working for copyright| &#9744;|
    |copyright report|Including scancode copyright in the report| &#9744;|
    |scancode|Schedule scancode from bulk view space |&#9744;|
+   |testing|write tests for scancode agent|&#9744;|
 
 ### How to test these changes
   - Fetch [sarita/newagent/scancode](https://github.com/itssingh/fossology/tree/sarita/newagent%2Fscancode) on your local by using command `$ git fetch https://github.com/itssingh/fossology sarita/newagent/scancode:scancode` and checkout to this branch.
