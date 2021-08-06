@@ -1,14 +1,11 @@
-- Using Ninka wrapper written in cpp to wrap scancode around fossology.
-- Installing ScanCode via `pip` and using as a command-line tool to detect `licenses`, `copyrights` both in source code and binary files.
-
-- Changes done in the fossology database
+### Changes done in the fossology database
   - Added four new tables
   - `scancode_copyright`: stores copyright statement scanned by scancode-toolkit
   - `scancode_author`: stores copyright author,email,URL scanned by scancode-toolkit
   - `scancode_copyright_event`: stores copyright statement deactivated by the user
   - `scancode_author_event`: stores copyright author,email,URL deactivated by the user
 
-- Changes done on UI
+### Changes done on UI
   - Added scancode as a parametric agent
 
     ![image](https://user-images.githubusercontent.com/43489890/128523831-742882a8-6a91-497b-a91a-a997c885b67d.png)
@@ -33,7 +30,7 @@
  
     ![image](https://user-images.githubusercontent.com/43489890/128525450-823cb24c-4930-4d92-b1bf-6d660dc1e4eb.png)
 
-- List of tasks
+### List of tasks
 
    | category | task | status |
    |----------|------|--------|
@@ -56,7 +53,7 @@
    |copyright report|Including scancode copyright in the report| &#9744;|
    |scancode|Schedule scancode from bulk view space |&#9744;|
 
-- How to test these changes
+### How to test these changes
   - Fetch [sarita/newagent/scancode](https://github.com/itssingh/fossology/tree/sarita/newagent%2Fscancode) on your local by using command `$ git fetch https://github.com/itssingh/fossology sarita/newagent/scancode:scancode` and checkout to this branch.
   - [Install FOSSology from source](https://github.com/fossology/fossology/wiki/Install-from-Source)
   - Upload a file from Source/URL/VCS then select license or copyright under scancode-toolkit.
@@ -67,8 +64,9 @@
   - check copyright bulk view or copyright single view for copyright information.
   - check author/email/url bulk view.
    *NOTE:* Please schedule fossology copyright as well in order to see copyright tables on UI (have to fix this).
+  - If you are facing problem in installing scancode, please install scancode-toolkit manually. 
 
-- If you are facing problem in installing scancode, please install scancode-toolkit manually. The steps to install scancode-toolkit:
+### The steps to install scancode-toolkit:
 
   - Install [Prerequisites](https://scancode-toolkit.readthedocs.io/en/latest/getting-started/install.html#prerequisites)
 
@@ -77,7 +75,7 @@
   - Run `$ python3 -m pip install --upgrade pip setuptools wheel` to install the latest versions of base utilities.
   - Run `$ python3 -m pip install scancode-toolkit` to install the latest version of ScanCode.
 
-- The steps to uninstall scancode-toolkit:
+### The steps to uninstall scancode-toolkit:
 
   - Run `$ python3 -m pip uninstall scancode-toolkit`
 
